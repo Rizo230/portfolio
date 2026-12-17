@@ -5,6 +5,7 @@ import CellIdentificationProject from "@/components/projects/CellIdentificationP
 import HomeLabProject from "@/components/projects/HomeLabProject";
 import PokemonArTcgProject from "@/components/projects/PokemonArTcgProject";
 import PortfolioWebsiteProject from "@/components/projects/PortfolioWebsiteProject";
+import HIVEGcsUpgrade from "@/components/projects/HIVEGcsUpgrade";
 
 export const metadata: Metadata = {
   title: "Projects | Leo Barnes",
@@ -35,10 +36,11 @@ export default function ProjectsPage() {
 
         <ProjectGrid>
           <AutonomousMacadamiaProject />
-          <CellIdentificationProject />
+          <HIVEGcsUpgrade />
           <HomeLabProject />
           <PokemonArTcgProject />
           <PortfolioWebsiteProject />
+          <CellIdentificationProject />
         </ProjectGrid>
       </section>
     </main>

@@ -49,6 +49,10 @@ const profileSkills = [
     detail: "infrastructure",
     title: "DOCKER + LINUX",
   },
+  {
+    detail: "agile delivery",
+    title: "PROJECT MANAGEMENT",
+  },
 ];
 
 const aboutNotebookRows = [

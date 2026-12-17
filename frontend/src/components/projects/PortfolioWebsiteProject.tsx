@@ -4,8 +4,8 @@ const project = {
   title: "Portfolio Website",
   category: "Full Stack",
   description:
-    "The full-stack portfolio site you are reading now, built to showcase projects, contact workflows, and future interactive demos.",
-  skills: ["Next.js", "TypeScript", "Go", "Tailwind CSS", "REST APIs"],
+    "The full-stack portfolio site you are reading now, built as a showcase, contact workflow, and future demo platform.",
+  skills: ["Next.js", "TypeScript", "Go", "Tailwind CSS", "Docker"],
   theme: "blue",
 } as const;
 
@@ -23,22 +23,22 @@ const siteMetrics = [
   {
     value: "5",
     label: "Project modules",
-    detail: "Each project can now own its expanded layout and content",
+    detail: "Each project owns its expanded layout and content",
   },
   {
-    value: "100%",
-    label: "Responsive target",
-    detail: "Desktop and mobile layouts designed from the same component set",
+    value: "Docker",
+    label: "Deployment path",
+    detail: "Frontend and backend are prepared for self-hosted deployment",
   },
 ];
 
 const siteArchitecture = [
-  "Define project shell",
-  "Write project components",
-  "Expand custom sections",
+  "Design site shell",
+  "Build project cards",
+  "Wire Go API",
   "Handle contact flow",
-  "Check API health",
-  "Prepare deployment",
+  "Containerize app",
+  "Deploy to lab",
 ];
 
 export default function PortfolioWebsiteProject() {
@@ -46,16 +46,15 @@ export default function PortfolioWebsiteProject() {
     <ProjectCard {...project}>
       <p className="portfolio-projects-detail-copy">
         This portfolio is a full-stack personal site built with a Next.js
-        frontend and a Go REST API. The frontend focuses on a responsive project
-        showcase with animated route transitions, expandable case-study cards, a
-        contact page, and a design system that can grow as new work is added.
-        The backend currently provides health and contact endpoints, with the
-        structure in place for self-hosted deployment and future live project
-        integrations.
+        frontend and a Go REST API. It is designed to showcase projects clearly,
+        handle contact workflows, and grow into a home for future interactive
+        demos. The frontend focuses on responsive project cards, route
+        transitions, and reusable page structure, while the backend provides the
+        API layer for health checks and contact submission.
         {"\n\n"}I built it as both a portfolio and a practical engineering platform:
-        something polished enough to represent my work, but simple enough to
-        keep extending with demos, infrastructure experiments, and deeper
-        technical writeups.
+        polished enough to represent my work, but simple enough to keep
+        extending with demos, infrastructure experiments, and deeper technical
+        writeups.
       </p>
 
       <div className="portfolio-projects-case-study">
@@ -64,9 +63,16 @@ export default function PortfolioWebsiteProject() {
           <p>
             The site is organized as a small full-stack application with a typed
             Next.js frontend, reusable portfolio shell components, project-owned
-            content components, and a Go backend for API-backed features. The
-            project cards are expandable, but each project can now decide its own
-            expanded layout without requiring a separate route.
+            content modules, and a Go backend for API-backed features. The
+            project cards are expandable, but each project can define its own
+            expanded case-study layout without requiring a separate route.
+          </p>
+
+          <p>
+            That structure makes the portfolio useful beyond a static resume. It
+            can present finished work, document ongoing infrastructure, connect
+            to backend workflows, and eventually host live demonstrations from
+            the same deployment path as the rest of my homelab.
           </p>
         </div>
 
@@ -99,10 +105,11 @@ export default function PortfolioWebsiteProject() {
         <div className="portfolio-projects-reflection">
           <h3>Why it matters</h3>
           <p>
-            The site gives me a controlled place to turn project work into
-            readable case studies and interactive demos. The next improvements
-            are adding richer media for each card and connecting the deployment
-            path to my home lab.
+            This project ties together the parts of software I want the
+            portfolio to prove: frontend taste, backend ownership, deployment
+            awareness, and the ability to keep a real product evolving. The next
+            improvements are richer media for each project card and a complete
+            self-hosted deployment path through my home lab.
           </p>
         </div>
       </div>

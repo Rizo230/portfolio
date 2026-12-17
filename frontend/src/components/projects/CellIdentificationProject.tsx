@@ -7,7 +7,7 @@ const project = {
   description:
     "A computer-vision project using deep learning to classify isolated cells in microscopy images.",
   skills: ["Python", "TensorFlow / Keras", "CNN Development"],
-  theme: "teal",
+  theme: "gold",
 } as const;
 
 const classifierMetrics = [
@@ -158,7 +158,7 @@ export default function CellIdentificationProject() {
         </div>
 
         <div className="portfolio-projects-reflection">
-          <h3>What I learned</h3>
+          <h3>Key Learnings</h3>
           <p>
             This project proved to be a great introduction to computer vision
             and deep learning and its workflow. It demonstrated that a more

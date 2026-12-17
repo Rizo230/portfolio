@@ -17,6 +17,7 @@
   --teal: #0c8f83;
   --green: #91b72b;
   --rust: #ad4f2c;
+  --gold: #d6a64b;
   --profile-card-home-top: 145px;
   --profile-card-about-top: 96px;
   --profile-card-home-height: 490px;
@@ -576,7 +577,7 @@ body {
 
 .portfolio-project-card-2 a {
   background: var(--teal);
-  color: #090d0c;
+  color: #06100f;
 }
 
 .portfolio-project-card-2 a::before {
@@ -849,11 +850,17 @@ body {
   color: #f4fbff;
 }
 
+.portfolio-projects-card--gold {
+  background: var(--gold);
+  color: #21190b;
+}
+
 .portfolio-projects-card--rust.is-expanded,
 .portfolio-projects-card--teal.is-expanded,
 .portfolio-projects-card--dark.is-expanded,
 .portfolio-projects-card--green.is-expanded,
-.portfolio-projects-card--blue.is-expanded {
+.portfolio-projects-card--blue.is-expanded,
+.portfolio-projects-card--gold.is-expanded {
   color: var(--foreground);
 }
 
@@ -875,6 +882,10 @@ body {
 
 .portfolio-projects-card--blue.is-expanded {
   border-color: color-mix(in srgb, #2f6f8f 78%, #ffffff 12%);
+}
+
+.portfolio-projects-card--gold.is-expanded {
+  border-color: color-mix(in srgb, var(--gold) 78%, #ffffff 10%);
 }
 
 .portfolio-projects-card--rust.is-expanded .portfolio-projects-toggle {
@@ -900,6 +911,11 @@ body {
 .portfolio-projects-card--blue.is-expanded .portfolio-projects-toggle {
   background: #2f6f8f;
   color: #f4fbff;
+}
+
+.portfolio-projects-card--gold.is-expanded .portfolio-projects-toggle {
+  background: var(--gold);
+  color: #21190b;
 }
 
 .portfolio-projects-toggle {
@@ -1029,6 +1045,10 @@ body {
   border-top-color: color-mix(in srgb, #2f6f8f 44%, transparent);
 }
 
+.portfolio-projects-card--gold.is-expanded .portfolio-projects-skills {
+  border-top-color: color-mix(in srgb, var(--gold) 44%, transparent);
+}
+
 .portfolio-projects-skills li {
   border: 1px solid currentColor;
   border-radius: 999px;
@@ -1129,9 +1149,18 @@ body {
 .portfolio-projects-reflection h3 {
   margin: 0;
   color: var(--foreground);
-  font-size: 1.08rem;
+  font-size: 1.3rem;
   font-weight: 900;
-  line-height: 1.1;
+  line-height: 1.25;
+}
+
+.portfolio-projects-case-block h4,
+.portfolio-projects-reflection h4 {
+  margin: 20px 0 0;
+  color: var(--foreground);
+  font-size: 1.08rem;
+  font-weight: 800;
+  line-height: 1.35;
 }
 
 .portfolio-projects-case-block p,

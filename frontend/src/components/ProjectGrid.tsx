@@ -10,7 +10,7 @@ import {
   useState,
 } from "react";
 
-export type ProjectCardTheme = "rust" | "teal" | "dark" | "green" | "blue";
+export type ProjectCardTheme = "rust" | "teal" | "dark" | "green" | "blue" | "gold";
 
 export type ProjectCardSummary = {
   title: string;

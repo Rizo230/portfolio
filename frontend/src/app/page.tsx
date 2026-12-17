@@ -10,15 +10,15 @@ export const dynamic = "force-dynamic";
 
 const projectLinks = [
   {
-    label: "Macadamia Challenge",
+    label: "Robotics",
     value: "Autonomous orchard robot",
     href: "/projects#project-autonomous-macadamia-orchard-robot",
     preferred: false,
   },
   {
-    label: "AI Cancer Detection",
-    value: "Microscopy cell classifier",
-    href: "/projects#project-ai-powered-cell-identification",
+    label: "Project Management",
+    value: "Ground control station upgrade",
+    href: "/projects#project-hive-ground-control-station-upgrade",
     preferred: false,
   },
 ];
